@@ -1,0 +1,243 @@
+@import url("./global.css");
+
+body {
+    background-color: var(--color-Washi);
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-Washi);
+    padding: 10px 0;
+    border-bottom: 2px solid var(--color-Indigo);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo img {
+    height: 45px;
+}
+
+.logo span {
+    font-family: var(--font-size-h5);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 37px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-Dark);
+    font-family: var(--font-size-button);
+    font-size: 13px;
+    font-weight: 600;
+
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    background-color: var(--color-Washi);
+    padding: 90px 0;
+
+}
+
+.hero-texto {
+    display: flex;
+    flex-direction: column;
+    width: 480px;
+}
+
+.hero-texto span {
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.hero-texto h1 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    line-height: 1;
+    text-transform: uppercase;
+    color: var(--color-Indigo);
+}
+
+.hero-texto .vermelho {
+    color: var(--color-Primary);
+}
+
+.hero-texto p {
+    font-size: var(--font-size-caption);
+    line-height: 1.5;
+    margin: 24px 0 32px;
+}
+
+.botoes {
+    display: flex;
+    gap: 40px;
+}
+
+.botoes a {
+    text-decoration: none;
+    font-size: 13px;
+    padding: 12px 28px;
+    border: 1px solid var(--color-Dark);
+}
+
+.botoes .botao-cheio {
+    background-color: var(--color-Primary);
+    border-color: var(--color-Primary);
+    color: var(--color-Light);
+}
+
+.botoes .botao-borda {
+    color: var(--color-Dark);
+}
+
+.hero-imagem {
+    width: 440px;
+    height: 340px;
+    object-fit: cover;
+}
+
+
+.pratos {
+    background-color: var(--color-Primary);
+    padding: 40px 20px 60px;
+}
+
+.pratos-titulo {
+    max-width: 960px;
+    margin: 0 auto 32px;
+    color: var(--color-Light);
+    font-size: 12px;
+}
+
+.pratos-titulo h2 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 300px;
+    background-color: var(--color-Washi);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px 16px 24px;
+    font-size: 12px;
+}
+
+.card-texto h3 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h6);
+}
+
+.card-texto strong {
+    color: var(--color-Dourado);
+}
+
+
+.sobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 20px;
+}
+
+.sobre-imagem {
+    width: 440px;
+    height: 420px;
+    object-fit: cover;
+}
+
+.sobre-texto {
+    width: 480px;
+    font-size: var(--font-size-caption);
+}
+
+.sobre-texto h2 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    text-transform: uppercase;
+}
+
+.sobre-texto h4 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h6);
+    margin-top: 16px;
+}
+
+.sobre-texto p {
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-Indigo);
+    color: var(--color-Light);
+    padding: 50px 0;
+}
+
+.infos {
+    display: flex;
+    gap: 60px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.info h5 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-button);
+    color: var(--color-Dourado);
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.redes img {
+    width: 20px;
+    height: 20px;
+}

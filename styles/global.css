@@ -1,0 +1,31 @@
+/* ----- RESET ----- */
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-Primary: #A83232;
+    --color-Dark: #171717;
+    --color-Light: #FFFFFF;
+    --color-Grey: #777064;
+    --color-Dourado: #C9A03D;
+    --color-Washi: #F3ECDD;
+    --color-Sakura: #EDB8B8;
+    --color-Indigo: #1F2A44;
+
+    --font-size-h1: 96px;
+    --font-size-h2: 64px;
+    --font-size-h3: 52px;
+    --font-size-h4: 36px;
+    --font-size-h5: 28px;
+    --font-size-h6: 20px;
+    --font-size-body: 18px;
+    --font-size-button: 16px;
+    --font-size-caption: 14px;
+
+    --font-title: "Bebas Neue", sans-serif;
+    --font-body: "Inter", sans-serif;
+}
