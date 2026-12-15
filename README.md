@@ -151,4 +151,4 @@ kaiyo/
 ## 👩‍💻 Autor
 
 Desenvolvido por **Alexandre Sartori de Araújo**
-[LinkedIn](https://linkedin.com/in/seu-perfil) · [GitHub](https://github.com/seu-usuario)
+[GitHub]([https://github.com/seu-usuario](https://github.com/alexandresartoriaraujo-ship-it?tab=repositories))
